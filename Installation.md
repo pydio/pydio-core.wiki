@@ -2,16 +2,16 @@
 
 This quick-install guide will cover most common cases : you have an FTP access to a remote server running PHP (>5.1) and accessible through the web. If you can log directly on the server via SSH, you will probably know how to skip some of these steps. There is this tutorial for CentOS users written by Mathieu on Argeo’s wiki, as well as specific upgrade instructions if you are coming from an existing installation. Others, well, follow the steps!
 
-> 1. *Download the latest build* of AjaXplorer from the download page, and extract its content (using any zip tool like winzip, 7zip, tar -xzf on linux…) somewhere on your computer.
+> 1. **Download the latest build** of AjaXplorer from the download page, and extract its content (using any zip tool like winzip, 7zip, tar -xzf on linux…) somewhere on your computer.
 
-> 2. *Upload the archive content on the server* (via FTP) in a web-accessible folder. Make sure that the « data » sub-folder is writeable by the webserver. 
+> 2. **Upload the archive content on the server** (via FTP) in a web-accessible folder. Make sure that the « data » sub-folder is writeable by the webserver. 
 > For example put it in /your/web/root/ajaxplorer.
 
-> 3. *Access the installation* via the web browser : the AjaXplorer Diagnostic Tool is launched and tries to detect problems.
+> 3. **Access the installation** via the web browser : the AjaXplorer Diagnostic Tool is launched and tries to detect problems.
 > Review any error or warnings then click on « Continue to AjaXplorer ».
-> The URL may look like www.domain.tld/ajaxplorer/
+> The URL may look like www.domain.tld/ajaxplorer/4.
 
-> *4* *Log in with the admin/admin* credentials and change the admin password now. AjaXplorer is up and running!
+> 4. **Log in with the admin/admin** credentials and change the admin password now. AjaXplorer is up and running!
 > The « Change Password » menu is accessible by clicking on the « Logged as admin » button.
 
 ## Installing AjaXplorer using the Linux packages
