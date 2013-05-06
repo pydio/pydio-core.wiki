@@ -1,10 +1,18 @@
-[Proposal, TBC] 
+> [This is a proposal, fixme]
 
 # Configuration Guide
 
 ## Quick Start : deploy, follow install, use.
 
+Deploy AjaXplorer in a couple of steps :
+1. Download and deploy archive on your server
+2. Run through the diagnostic and fix your server configurations
+3. Run through the installer to be up and running quickly
+4. Enjoy!
+
 ## Upgrading AjaXplorer
+
+
 
 ## Setting up Configuration storage
 
