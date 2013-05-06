@@ -36,28 +36,42 @@
 ### Parameters & Actions tabs
 ### Example : disable and action for a subset of users
 
-## Enrich the user experience
+# Enrich the user experience
 
-### Activate editors and alternative up loaders : exif, imagick, java upload applet.  
-### Command Line version of the server
-### WebSocket server activation
-### WebDAV server
-### Tuning server performances : APC, PowerFS, XSendFile
-### Fine-tune the place of the actions in the GUI
+## Activate editors and alternative up loaders : exif, imagick, java upload applet.  
 
-## Advanced configurations
+## Command Line version of the server
 
-### Setting up emailer
-### Using the task scheduler to purge expired files
-### Creating workspace templates to let users create their own workspace
-### Defining custom variables in repository options
-### Going further with custom variables
-### Setting up a remote authentication to your custom CMS
-### Setting up a remote authentication to your custom CMS (II) testing mobile access
-### Recommended architecture for cloud-based deployment
+## WebSocket server activation
 
-## Securing your installation
+## WebDAV server
 
-### AjaXplorer security model
-### Switching to HTTPS
-### Make sure your Apache / IIS / NginX is correctly setup
+## Tuning server performances : APC, PowerFS, XSendFile
+
+## Fine-tune the place of the actions in the GUI
+
+# Advanced configurations
+
+## Setting up emailer
+
+## Using the task scheduler to purge expired files
+
+## Creating workspace templates to let users create their own workspace
+
+## Defining custom variables in repository options
+
+## Going further with custom variables
+
+## Setting up a remote authentication to your custom CMS
+
+## Setting up a remote authentication to your custom CMS (II) testing mobile access
+
+## Recommended architecture for cloud-based deployment
+
+# Securing your installation
+
+## AjaXplorer security model
+
+## Switching to HTTPS
+
+## Make sure your Apache / IIS / NginX is correctly setup
