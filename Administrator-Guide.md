@@ -5,10 +5,31 @@
 ## Quick Start : deploy, follow install, use.
 
 Deploy AjaXplorer in a couple of steps :
+
 1. Download and deploy archive on your server
+
 2. Run through the diagnostic and fix your server configurations
+
 3. Run through the installer to be up and running quickly
-4. Enjoy!
+
+4. Use AjaXplorer.
+
+### Deploy archive on your server
+
+Download the latest stable version from [http://ajaxplorer.info/download Download Page], either as ZIP or TAR.GZ format.
+
+Using your favorite FTP client or SCP command, upload this package to your webserver, and extract its content to a web-accessible folder (e.g. */var/www/ajaxplorer*).
+
+Make sure the *data* path is writeable by the webserver. For example :
+<code>chown -R www-data:www-data /var/www/ajaxplorer/data</code>
+
+### Run through the diagnostic and fix the necessary errors
+
+Most commons problems will be the followings [TBC]
+
+### Run through the installer
+
+[TBC]
 
 ## Upgrading AjaXplorer
 
