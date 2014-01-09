@@ -1,1 +1,1 @@
-Welcome to the ajaxplorer-core wiki!
+Please go to [http://pyd.io/administrator/](http://pyd.io/administrator/) to read the full admin guide.
