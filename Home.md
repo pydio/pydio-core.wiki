@@ -1,1 +1,1 @@
-Please go to [http://pyd.io/administrator/](http://pyd.io/administrator/) to read the full admin guide.
+Please go to [https://pydio.com/docs/](https://pydio.com/docs/) to read the full admin guide.
