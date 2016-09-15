@@ -1,0 +1,1 @@
+TODO: This page will give tips & tricks for testing Pydio7 new features.
