@@ -1,5 +1,3 @@
-# Must-Read: changes under the PHP hood
-
 ## Php Version Requirements
 
 Due to new third-party libraries we use in Pydio code, PHP minimal version is not bumped to **5.6**. Version 7 should be supported out-of-the-box as well.
