@@ -9,5 +9,5 @@ To do this right, we want to restrict the beta-program to really motivated admin
 ## Table of contents
 
 * Introduction (this page)
-* [Must-read : PHP changes under the hood](./Pydio-7-Beta---Must-Read-PHP-Changes)
+* [Must-read : PHP changes under the hood](./Must-Read:-PHP-Changes-under-the-hood)
 * [Performing / Troubleshooting Upgrade](./Performing---Troubleshooting-Upgrade)
