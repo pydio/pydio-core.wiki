@@ -57,9 +57,23 @@ Concretely, this allows us to implement new interesting features, like cross-wor
 
 ### What does it imply?
 
+#### Caching Required
+
 If you read about the "registry" before, you may know that this User/Workspace couple is also tightly linked to a given version of the "registry": when a user1 is logged on workspace1, the current registry is reflecting this by using the user1 role and workspace configs to enable/disable some features. Handling multiple contexts internally thus imply to handle multiple versions of the registry as well, which can be resource intensive.  
 
 For that reason, we pushed forward the use of Caching, and **it is really, really recommended to use an in-memory caching system with Pydio**. Basically, APCu extension is quite easy to install and should be the solution. Using an external Redis server would be a very good option for large scale deployments.
+
+#### Codes modification (for custom devs)
+
+Typically where a plugin code was trying to find the current user, it was done in Pydio6 with 
+```php
+$loggedUser = AuthService::getLoggedUser();
+````
+Now the context is passed through the RequestInterface object: 
+```php
+$ctx = $requestInterface->getAttribute("ctx");
+$crtUser = $ctx->getUser();
+```
 
 ## Removed features
 
