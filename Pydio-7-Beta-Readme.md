@@ -23,7 +23,7 @@ The PHP code had a **massive** rewrite, following more modern PHP recommandation
 * PSR7 Pattern for Http server modelisation, using Zend\Diactoros implementation of RequestInterface / ResponseInterface and our own implementation of the Middleware pattern.
 * Pydio core code (which is not inside plugins) has been reorganized to split classes into smaller ones and make naming more comprehensive
 
-*What does it imply ?*
+### What does it imply ?
 
 100% of the PHP Classes were at least modified if not totally rewritten. Your custom plugins **will very probably be broken**. However, migration should not be that hard, and will be based on (1) using namespaces to import and call core classes and (2) changing main action methods signatures from array parameters to Request/Response parameters. See developer docs (TODO).  
 
@@ -31,7 +31,7 @@ The PHP code had a **massive** rewrite, following more modern PHP recommandation
 
 One huge step is at last the integration of an internal routing component, that will replace all the fancy RewriteRules that we had. This is super powerful, and based on the nikic/fast-route component. 
 
-*What does it imply ?*
+### What does it imply ?
 
 The main .htaccess (and its web.config or nginx configs counterparts) will be extremely simplified. We now only need the redirection of all request to /index.php. For the .htaccess case, this should be applied automatically at upgrade. For example, the rewrite rules will now look like : 
 ```
@@ -43,7 +43,7 @@ RewriteRule (.*) index.php [L]
 ``` 
 Nice! And that's not all. 
 
-*Shares access point*
+### Shares access point
 
 With that new capacity, we could now remove the need of having a specific `data/public` folder for accessing the shared links, and we can easily configure the public access point that will as well be redirected to the main index.php. By default, it will now be served on `/public/` access point! For a new install, the data/public folder should now be unnecessary. For a previous install, upgrade will change the content of data/public/share.php to make sure links pointing to data/public are still working. 
 
@@ -55,7 +55,7 @@ Now instead, this Context information is passed all along the code via function 
 
 Concretely, this allows us to implement new interesting features, like cross-workspace search on the user home page, and many administrative operations where admin can "impersonate" a user to launch a task on any given workspace. 
 
-*What does it imply?*
+### What does it imply?
 
 If you read about the "registry" before, you may know that this User/Workspace couple is also tightly linked to a given version of the "registry": when a user1 is logged on workspace1, the current registry is reflecting this by using the user1 role and workspace configs to enable/disable some features. Handling multiple contexts internally thus imply to handle multiple versions of the registry as well, which can be resource intensive.  
 
