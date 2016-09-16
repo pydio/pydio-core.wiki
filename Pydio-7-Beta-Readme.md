@@ -46,13 +46,14 @@ With that new capacity, we could now remove the need of having a specific `data/
 ## Context and session, caching
 
 Another massive refactoring was done on how pydio code knows about the current 'context' in which it is operating : the context is a USER and a WORKSPACE. In the previous versions (and since AjaXplorer time), this information was stored in the session: when a user logs in and go to a given workspace, the session was updated with this current state. And then in every part of the code, we accessed the session to know about that. This was ok, but had a limitation for applying actions that should have an impact on an other context. For example, when an action done inside a shared workspace should notify its "parent workspace" that something happened, there was some hacky temporary session switching + switch back to current. 
+
 Now instead, this Context information is passed all along the code via function parameters, and only a very top layer is still managing the session context. 
 
 Concretely, this allows us to implement new interesting features, like cross-workspace search on the user home page, and many administrative operations where admin can "impersonate" a user to launch a task on any given workspace. 
 
 *What does it imply?*
 
-If you read about the "registry" before, you may know that this User/Workspace couple is also tightly linked to a given version of the "registry": when a user1 is logged on workspace1, the current registry is reflecting this by using the user1 role and workspace configs to enable/disable some features. Handling multiple contexts internally thus imply to handle multiple versions of the registry as well, which can be resource intensive. 
+If you read about the "registry" before, you may know that this User/Workspace couple is also tightly linked to a given version of the "registry": when a user1 is logged on workspace1, the current registry is reflecting this by using the user1 role and workspace configs to enable/disable some features. Handling multiple contexts internally thus imply to handle multiple versions of the registry as well, which can be resource intensive.  
 For that reason, we pushed forward the use of Caching, and it is really, *really* recommanded to use an in-memory caching system with Pydio. Basically, APC/APCu is quite easy to install and should be the solution. Using an external Redis server would be a very good option for large scale deployments.     
 
 
