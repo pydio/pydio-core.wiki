@@ -4,3 +4,4 @@
 * [Introduction](./Pydio-7-Beta)
 * [Must-read: PHP changes](./Must-Read:-PHP-Changes-under-the-hood)
 * [Performing Upgrade](./Performing---Troubleshooting-Upgrade)
+* [Pydio Booster](./Pydio-Booster)
