@@ -8,7 +8,8 @@ For that reason, it is crucial to have as much people as possible to test Pydio 
 
 To do this right, we want to restrict the beta-program to really motivated admins/developers, and we will provide a real-time support channel to help debug, find issues, and make sure the stable version will go out ... stable. If you are not already registered, please simply [fill in this form](https://pydio.typeform.com/to/hf6K4O) with your email address. We will grant you access to the chatroom, and point to various available resources for testing.
 
-# Table of contents
+## Table of contents
 
-### [Must-read : PHP changes under the hood](./Pydio-7-Beta---Must-Read-PHP-Changes)
-### [Performing / Troubleshooting Upgrade](./Performing---Troubleshooting-Upgrade)
+* Introduction (this page)
+* [Must-read : PHP changes under the hood](./Pydio-7-Beta---Must-Read-PHP-Changes)
+* [Performing / Troubleshooting Upgrade](./Performing---Troubleshooting-Upgrade)
