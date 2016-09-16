@@ -1,4 +1,4 @@
-## Enlarge your Pydio!
+## Put your Pydio in orbit!
 
 Pydio Booster is a brand new tool that will put your Pydio under steroids! In this first version, it will contain: 
 * Out-of-the-box implementation of WebSockets, avoiding massive polling from all web and sync clients, and as such drastically reducing the load on your server
