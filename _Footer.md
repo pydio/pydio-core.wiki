@@ -1,1 +1,0 @@
-[Back to top](./Pydio-7-Beta-Readme)
