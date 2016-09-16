@@ -1,4 +1,4 @@
-# Introduction : Beta Program Description
+## Introduction : Beta Program Description
 
 As a self-hosted software, Pydio is deployed on many different environments, each of them having their own specificities. Furthermore, all the possible drivers for storage, and plugins, that may be used or not on each install make it almost impossible to have a 100% coverage testing. 
 
