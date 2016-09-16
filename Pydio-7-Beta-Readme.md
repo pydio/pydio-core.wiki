@@ -10,5 +10,5 @@ To do this right, we want to restrict the beta-program to really motivated admin
 
 # Table of contents
 
-## [Must-read : PHP changes under the hood](./Pydio-7-Beta---Must-Read-PHP-Changes)
-## [Performing / Troubleshooting Upgrade](./Performing---Troubleshooting-Upgrade)
+### [Must-read : PHP changes under the hood](./Pydio-7-Beta---Must-Read-PHP-Changes)
+### [Performing / Troubleshooting Upgrade](./Performing---Troubleshooting-Upgrade)
