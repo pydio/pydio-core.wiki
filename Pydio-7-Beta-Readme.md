@@ -56,5 +56,21 @@ Concretely, this allows us to implement new interesting features, like cross-wor
 If you read about the "registry" before, you may know that this User/Workspace couple is also tightly linked to a given version of the "registry": when a user1 is logged on workspace1, the current registry is reflecting this by using the user1 role and workspace configs to enable/disable some features. Handling multiple contexts internally thus imply to handle multiple versions of the registry as well, which can be resource intensive.  
 For that reason, we pushed forward the use of Caching, and it is really, *really* recommanded to use an in-memory caching system with Pydio. Basically, APC/APCu is quite easy to install and should be the solution. Using an external Redis server would be a very good option for large scale deployments.     
 
+## Removed features
+
+Please note that some legacy features, that were already discouraged since a couple of versions **were now totally removed**: 
+* PLUGINS : auth.serial / conf.serial plugins
+* PLUGINS : access.remote_fs / auth.cmsms
+* THEMES : oxygen, umbra, vision. All except orbit were removed, we'll rework a new theme system based on orbit in the future.
+
+If you are using one of these, upgrade should not be possible.
 
 # Performing / Troubleshooting Upgrade
+
+Pydio Beta1 is available as Pydio Core 6.5.1 on the "Development" Channel. You just have to switch the updater plugin to this channel and check for update. 
+Upgrade should successfully load the new source code, and apply the following changes : 
+* Update .htaccess content
+* Update data/public/share.php content for backward compatibiliy
+* Update AWS SDK Version to v3 (the aws.phar is no more required, we embed an up-to-date sdk in Pydio).
+
+After the upgrade procedure, and until you are logged out, you will probably see sone "Internal Errors" appear, as the data stored in the session (inc. your user object) will be out-of-sync with the new code. Clearing your browser cookies and reload should fix the problem. 
