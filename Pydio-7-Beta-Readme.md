@@ -25,7 +25,37 @@ The PHP code had a **massive** rewrite, following more modern PHP recommandation
 
 ### What does it imply ?
 
-100% of the PHP Classes were at least modified if not totally rewritten. Your custom plugins **will very probably be broken**. However, migration should not be that hard, and will be based on (1) using namespaces to import and call core classes and (2) changing main action methods signatures from array parameters to Request/Response parameters. See developer docs (TODO).  
+100% of the PHP Classes were at least modified if not totally rewritten. Your custom plugins **will very probably be broken**. However, migration should not be that hard, and will be based on (1) using namespaces to import and call core classes and (2) changing main action methods signatures from array parameters to Request/Response parameters. 
+Were the standard signature for plugin actions used to be 
+```php
+/**
+ * @param string $actionName Name of the current action
+ * @param array $httpVars Array of key value passed through GET or POST
+ * @param array $fileVars Array of file data parsed by php upload.
+ */
+public function myAction($actionName, $httpVars, $fileVars){
+    echo "Hello World";
+}
+```
+It is now
+```php
+use Psr\Http\Message\ResponseInterface;
+use Psr\Http\Message\ServerRequestInterface;
+use Psr\Http\Message\UploadedFileInterface;
+
+/**
+ * @param string $requestInterface A Psr\
+ * @param array $responseInterface Array of key value passed through GET or POST
+ */
+public function myAction(ServerRequestInterface $requestInterface, ResponseInterface &$responseInterface){
+    $actionName    = $requestInterface->getAttribute("action");
+    $httpVars      = $requestInterface->getParsedBody();
+    /** @var UploadedFileInterface[] $uploadedFiles */
+    $uploadedFiles = $request->getUploadedFiles();
+    $responseInterface->getBody()->write("Hello World");
+}
+```
+Although the first one is still made backward-compatible, it is highly recommended to switch to the new signature.
 
 ## Routing
 
