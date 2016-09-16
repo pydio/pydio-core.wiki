@@ -1,4 +1,4 @@
-# Performing / Troubleshooting Upgrade
+## In-App Updater
 
 Pydio Beta1 is available as Pydio Core 6.5.1 on the "Development" Channel. You just have to switch the updater plugin to this channel and check for update. 
 Upgrade should successfully load the new source code, and apply the following changes : 
