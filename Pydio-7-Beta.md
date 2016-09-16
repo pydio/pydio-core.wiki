@@ -11,3 +11,4 @@ To do this right, we want to restrict the beta-program to really motivated admin
 * Introduction (this page)
 * [Must-read : PHP changes under the hood](./Must-Read:-PHP-Changes-under-the-hood)
 * [Performing / Troubleshooting Upgrade](./Performing---Troubleshooting-Upgrade)
+* [Pydio Booster](./Pydio-Booster)
