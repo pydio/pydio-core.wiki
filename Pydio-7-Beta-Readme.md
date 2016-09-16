@@ -58,7 +58,8 @@ Concretely, this allows us to implement new interesting features, like cross-wor
 *What does it imply?*
 
 If you read about the "registry" before, you may know that this User/Workspace couple is also tightly linked to a given version of the "registry": when a user1 is logged on workspace1, the current registry is reflecting this by using the user1 role and workspace configs to enable/disable some features. Handling multiple contexts internally thus imply to handle multiple versions of the registry as well, which can be resource intensive.  
-For that reason, we pushed forward the use of Caching, and it is really, *really* recommanded to use an in-memory caching system with Pydio. Basically, APC/APCu is quite easy to install and should be the solution. Using an external Redis server would be a very good option for large scale deployments.     
+
+For that reason, we pushed forward the use of Caching, and **it is really, really recommended to use an in-memory caching system with Pydio**. Basically, APCu extension is quite easy to install and should be the solution. Using an external Redis server would be a very good option for large scale deployments.
 
 ## Removed features
 
