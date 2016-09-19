@@ -15,6 +15,6 @@
 ### Pydio Booster:
 [See dedicated page](./Pydio-Booster)
 
-If you are not an enterprise user, we are happy to offer a temporary license for testing this new package. Please contact us via the chat room, providing your pydio.com account identifier. 
+If you are not an enterprise user, we are happy to offer a temporary license for testing this new package. Please contact us via the chat room on [Pydio](https://pydio.com) or using [Contact](https://pydio.com/contact), providing your pydio.com account identifier. 
 
 [NEXT](./What-to-test-%3F)
