@@ -1,19 +1,22 @@
-## Php Version Requirements
+## PHP Version Requirements
 
-Due to new third-party libraries we use in Pydio code, PHP minimal version is not bumped to **5.6**. Version 7 should be supported out-of-the-box as well.
+Due to new third-party libraries we use in Pydio code, PHP minimal version is now bumped to **5.6**.
 
-## Php Standards Recommandations
+PHP version 7 should be supported out-of-the-box as well.
 
-The PHP code had a **massive** rewrite, following more modern PHP recommandations, particularly: 
+## PHP Standards Recommendations
+
+The PHP code underwent a **massive** rewrite, following more modern PHP recommendations, particularly: 
 * Namespaces for all pydio classes
 * PSR4 for class loading
-* Composer for external dependencies
-* PSR7 Pattern for Http server modelisation, using Zend\Diactoros implementation of RequestInterface / ResponseInterface and our own implementation of the Middleware pattern.
+* [Composer](https://getcomposer.org/download/) for external dependencies
+* PSR7 Pattern for HTTP server modelisation, using Zend\Diactoros implementation of RequestInterface / ResponseInterface and our own implementation of the Middleware pattern.
 * Pydio core code (which is not inside plugins) has been reorganized to split classes into smaller ones and make naming more comprehensive
 
-### What does it imply ?
+### What does it imply?
 
 100% of the PHP Classes were at least modified if not totally rewritten. Your custom plugins **will very probably be broken**. However, migration should not be that hard, and will be based on (1) using namespaces to import and call core classes and (2) changing main action methods signatures from array parameters to Request/Response parameters. 
+
 Were the standard signature for plugin actions used to be 
 ```php
 /**
@@ -63,11 +66,11 @@ Nice! And that's not all.
 
 ### Shares access point
 
-With that new capacity, we could now remove the need of having a specific `data/public` folder for accessing the shared links, and we can easily configure the public access point that will as well be redirected to the main index.php. By default, it will now be served on `/public/` access point! For a new install, the data/public folder should now be unnecessary. For a previous install, upgrade will change the content of data/public/share.php to make sure links pointing to data/public are still working. 
+With that new capacity, we were able to remove the need for having a specific `data/public` folder to access the shared links, and we can easily configure the public access point that will as well be redirected to the main index.php. By default, it will now be served on `/public/` access point! For a new install, the data/public folder should now be unnecessary. For a previous install, upgrade will change the content of data/public/share.php to make sure links pointing to data/public are still working. 
 
 ## Context and session, caching
 
-Another massive refactoring was done on how pydio code knows about the current 'context' in which it is operating : the context is a USER and a WORKSPACE. In the previous versions (and since AjaXplorer time), this information was stored in the session: when a user logs in and go to a given workspace, the session was updated with this current state. And then in every part of the code, we accessed the session to know about that. This was ok, but had a limitation for applying actions that should have an impact on an other context. For example, when an action done inside a shared workspace should notify its "parent workspace" that something happened, there was some hacky temporary session switching + switch back to current. 
+Another massive refactoring was done on how pydio code knows about the current 'context' in which it is operating : the context is a USER and a WORKSPACE. In the previous versions (and since AjaXplorer time), this information was stored in the session: when a user logs in and goes to a given workspace, the session was updated with this current state. And then in every part of the code, we accessed the session to know about that. This was ok, but had a limitation for applying actions that should have an impact on an other context. For example, when an action done inside a shared workspace should notify its "parent workspace" that something happened, there was some hacky temporary session switching + switch back to current. 
 
 Now instead, this Context information is passed all along the code via function parameters, and only a very top layer is still managing the session context. 
 
