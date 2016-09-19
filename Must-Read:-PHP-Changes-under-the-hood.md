@@ -104,3 +104,5 @@ Please note that some legacy features, that were already discouraged since a cou
 * THEMES : oxygen, umbra, vision. All except orbit were removed, we'll rework a new theme system based on orbit in the future.
 
 If you are using one of these, upgrade should not be possible.
+
+[NEXT](https://github.com/pydio/pydio-core/wiki/Must-Read:-PHP-Changes-under-the-hood)
