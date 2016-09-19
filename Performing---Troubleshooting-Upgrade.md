@@ -1,3 +1,8 @@
+## Backups, backups, backups!
+We are pretty confident that this beta will not mess up your installation. That said, we would not recommend you enough to backup the whole installation (files and DB) to make sure to be able to easily revert if anything goes wrong. 
+
+Best case would be to use snapshots if you are working in a virtualized environment.
+
 ## In-App Updater
 
 Pydio Beta1 is available as Pydio Core 6.5.1 on the "Development" Channel. You just have to switch the updater plugin to this channel and check for update. 
