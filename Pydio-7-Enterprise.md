@@ -17,4 +17,4 @@
 
 If you are not an enterprise user, we are happy to offer a temporary license for testing this new package. Please contact us via the chat room, providing your pydio.com account identifier. 
 
-[NEXT](./What-to-test-?)
+[NEXT](./What-to-test-%3F)
