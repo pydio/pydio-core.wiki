@@ -9,6 +9,6 @@ Pydio Booster is a separate binary that must be launched on your server, and con
 
 ## Testing Pydio Booster
  
-During this beta program, we will limit the tests to the Pydio Enterprise users. If you are already paying customers, you are entitled to test the new Pydio Enterprise package plus Pydio Booster v1. If you are using the community version but you are interested to digg into the future, **we are glad to offer a temporary license for Pydio Enterprise, for testing this new tool**. Please contact us directly via the chat room, giving us your pydio.com account identifier.
+During this beta program, we will limit the tests to the Pydio Enterprise users. If you are already paying customers, you are entitled to test the new Pydio Enterprise package plus Pydio Booster v1. If you are using the community version but you are interested to digg into the future, **we are glad to offer a temporary license for Pydio Enterprise, for testing this new tool**. Please contact us via the chat room on [Pydio](https://pydio.com) or using [Contact](https://pydio.com/contact), providing your pydio.com account identifier.
 
 [NEXT](https://github.com/pydio/pydio-core/wiki/Pydio-7-Enterprise)
