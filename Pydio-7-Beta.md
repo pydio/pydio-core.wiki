@@ -13,3 +13,4 @@ To do this right, we want to restrict the beta-program to really motivated admin
 * [Performing / Troubleshooting Upgrade](./Performing---Troubleshooting-Upgrade)
 * [Pydio Booster](./Pydio-Booster)
 * [Pydio Enterprise](./Pydio-7-Enterprise)
+* [What to test?](./What-to-test-%3F)
