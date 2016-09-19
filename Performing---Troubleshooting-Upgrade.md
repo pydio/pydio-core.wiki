@@ -13,4 +13,6 @@ Upgrade should successfully load the new source code, and apply the following ch
 
 After the upgrade procedure, and until you are logged out, you will probably see sone "Internal Errors" appear, as the data stored in the session (inc. your user object) will be out-of-sync with the new code. Clearing your browser cookies and reload should fix the problem.
 
+Some UI resources may require a hard refresh (clearing your browser cache) as well.
+
 [NEXT](https://github.com/pydio/pydio-core/wiki/Pydio-Booster)
