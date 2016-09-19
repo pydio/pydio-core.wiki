@@ -16,3 +16,5 @@
 [See dedicated page](./Pydio-Booster)
 
 If you are not an enterprise user, we are happy to offer a temporary license for testing this new package. Please contact us via the chat room, providing your pydio.com account identifier. 
+
+[NEXT](https://github.com/pydio/pydio-core/wiki/What-to-test-?)
