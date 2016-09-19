@@ -105,4 +105,4 @@ Please note that some legacy features, that were already discouraged since a cou
 
 If you are using one of these, upgrade should not be possible.
 
-[NEXT](https://github.com/pydio/pydio-core/wiki/Must-Read:-PHP-Changes-under-the-hood)
+[NEXT](https://github.com/pydio/pydio-core/wiki/Performing---Troubleshooting-Upgrade)
