@@ -1,4 +1,7 @@
-*Please note that Linux packages (RPM/Debian) are NOT available at this time, only tarballs (zip / tar.gz).*
+## Known Limitations (at version 6.5.1)
+
+- Please note that Linux packages (RPM/Debian) are NOT available at this time, only tarballs (zip / tar.gz)
+- DB Upgrade scripts were tested with MySQL only. Contributions are welcome to produce the corresponding versions for PG and SQLite. 
 
 ## Backups, backups, backups!
 We are pretty confident that this beta will not mess up your installation. That said, we would not recommend you enough to backup the whole installation (files and DB) to make sure to be able to easily revert if anything goes wrong. 
