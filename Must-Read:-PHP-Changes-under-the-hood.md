@@ -50,11 +50,11 @@ Although the first signature is backward-compatible, it is highly recommended to
 
 ## Routing
 
-One huge step is the long-awaited integration of an internal routing component that will replace all the fancy RewriteRules we had. This is super powerful, and based on the nikic/fast-route component. 
+One huge step is the long-awaited integration of an internal routing component that replaces all the fancy RewriteRules we had. This is super powerful, and based on the nikic/fast-route component. 
 
 ### What does it imply ?
 
-The main .htaccess (and its web.config or nginx configs counterparts) is extremely simplified. We now only need to redirect all requests to /index.php. This is done automatically during upgrade for the .htaccess file. The rewrite rules now look like : 
+The main .htaccess (and its web.config or nginx configs counterparts) is massively simplified - we only need to redirect all requests to /index.php. This is automatically done during upgrade for the .htaccess file. The rewrite rules now look like : 
 ```
 RewriteEngine on
 RewriteBase /pydio7
