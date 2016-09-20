@@ -46,7 +46,7 @@ public function myAction(ServerRequestInterface $requestInterface, ResponseInter
     $responseInterface->getBody()->write("Hello World");
 }
 ```
-Although the first one is backward-compatible, it is highly recommended to switch to the new signature.
+Although the first signature is backward-compatible, it is highly recommended to switch to the new one.
 
 ## Routing
 
