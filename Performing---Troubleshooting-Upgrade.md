@@ -17,6 +17,12 @@ After the upgrade procedure, and until you are logged out, **you will probably s
 
 Some UI resources may require a hard refresh (clearing your browser cache) as well.
 
+## Troubleshooting if something went wrong during upgrade
+
+The step described just above should avoid ending in an unstable state. However, if this should happen, please refer to the 6.5.1.* scripts located the code repository : 
+ - https://github.com/pydio/pydio-core/blob/develop/dist/php/6.5.1.php 
+ - https://github.com/pydio/pydio-core/blob/develop/dist/php/6.5.1.sql
+
 ## Install new version from scratch
 
 Zip / Tar.gz packages are available on our download sites : 
