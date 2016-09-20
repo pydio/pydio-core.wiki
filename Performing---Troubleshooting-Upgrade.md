@@ -1,3 +1,5 @@
+*Please note that Linux packages (RPM/Debian) are NOT available at this time, only tarballs (zip / tar.gz).*
+
 ## Backups, backups, backups!
 We are pretty confident that this beta will not mess up your installation. That said, we would not recommend you enough to backup the whole installation (files and DB) to make sure to be able to easily revert if anything goes wrong. 
 
@@ -14,5 +16,13 @@ Upgrade should successfully load the new source code, and apply the following ch
 After the upgrade procedure, and until you are logged out, **you will probably see some "Internal Errors" appear, as the data stored in your session (inc. your user object) will be out-of-sync with the new code**. Clearing your browser cookies and reload should fix the problem.
 
 Some UI resources may require a hard refresh (clearing your browser cache) as well.
+
+## Install new version from scratch
+
+Zip / Tar.gz packages are available on our download sites : 
+- https://download.pydio.com/pub/core/archives/pydio-core-6.5.1.zip
+- https://download.pydio.com/pub/core/archives/pydio-core-6.5.1.tar.gz
+
+For Pydio Enterprise packages, please contact us through the chatroom.
 
 [NEXT](https://github.com/pydio/pydio-core/wiki/Pydio-Booster)
