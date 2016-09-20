@@ -9,9 +9,9 @@ Pydio Beta1 is available as Pydio Core 6.5.1 on the "Development" Channel. You j
 Upgrade should successfully load the new source code, and apply the following changes : 
 * Update .htaccess content
 * Update data/public/share.php content for backward compatibiliy
-* Update AWS SDK Version to v3 (the aws.phar is no more required, we embed an up-to-date sdk in Pydio).
+* Update AWS SDK Version to v3 (the aws.phar is no longer required, we embed an up-to-date sdk in Pydio).
 
-After the upgrade procedure, and until you are logged out, **you will probably see sone "Internal Errors" appear, as the data stored in the session (inc. your user object) will be out-of-sync with the new code**. Clearing your browser cookies and reload should fix the problem.
+After the upgrade procedure, and until you are logged out, **you will probably see some "Internal Errors" appear, as the data stored in your session (inc. your user object) will be out-of-sync with the new code**. Clearing your browser cookies and reload should fix the problem.
 
 Some UI resources may require a hard refresh (clearing your browser cache) as well.
 
