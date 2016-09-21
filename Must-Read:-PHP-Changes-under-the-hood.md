@@ -1,6 +1,6 @@
 ## PHP Version Requirements
 
-Due to new third-party libraries we use in Pydio code, PHP minimal version is now bumped to **5.6**.
+Due to new third-party libraries we use in Pydio code, PHP minimal version is now bumped to **5.5.9**.
 
 PHP version 7 should be supported out-of-the-box as well.
 
