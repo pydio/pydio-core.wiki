@@ -25,5 +25,3 @@ Take this testing session as an adventure :-). If you just deploy a very basic P
 
 - **Cache Management**
   - [ ] Cache is becoming pretty agressive now. Try to find cases where it gets out-of-sync with the real data.
-
-You can share your experience on our [Forum](https://pydio.com/forum/)
