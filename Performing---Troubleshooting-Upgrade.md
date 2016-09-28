@@ -1,6 +1,6 @@
 ## Known Limitations / Issues 
 
-Currently at version 6.5.1
+Currently at version 6.5.2
 
 - Please note that Linux packages (RPM/Debian) are NOT available at this time, only tarballs (zip / tar.gz)
 - DB Upgrade scripts were tested with MySQL only. Contributions are welcome to produce the corresponding versions for PG and SQLite. 
