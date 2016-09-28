@@ -8,7 +8,6 @@ Currently at version 6.5.2
 - Potential issues during upgrade
  - [x] data/public/share.php is updated but with a blank line at the beginning of the file (before the <?php tag), breaking the existing share links. Just remove the blank line (fixed in 6.5.2)
 
-- Server stuck when installing Pydio Enterprise with a valid license : we are in the process of removing any dependency to mcrypt extension, as it will be deprecated in php7.1. We use a pure-php implementation for decrypting legacy strings (inc. license string) and it seems it can get stuck if the encoded data is wrong. Make sure to copy paste license name / license string at one in the field boxes, so that the installer will only test a correct value. 
 
 ## Backup!
 We are pretty confident that this beta will not mess up your installation. That said, we would not recommend you enough to backup the whole installation (files and DB) to make sure to be able to easily revert if anything goes wrong. 
