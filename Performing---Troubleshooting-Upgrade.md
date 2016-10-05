@@ -1,12 +1,12 @@
 ## Known Limitations / Issues 
 
-Currently at version 6.5.2
+Currently at version 6.5.3
 
 - Please note that Linux packages (RPM/Debian) are NOT available at this time, only tarballs (zip / tar.gz)
 - DB Upgrade scripts were tested with MySQL only. Versions are now present for PG and SQLite but not tested. Contributions welcome on that.
 
 - Potential issues during upgrade
- - [x] data/public/share.php is updated but with a blank line at the beginning of the file (before the <?php tag), breaking the existing share links. Just remove the blank line (fixed in 6.5.2)
+ - [x] data/public/share.php is updated but with a blank line at the beginning of the file (before the <?php tag), breaking the existing share links. Just remove the blank line (**fixed in 6.5.2**)
 
 
 ## Backup!
@@ -16,7 +16,7 @@ Best case would be to use snapshots if you are working in a virtualized environm
 
 ## In-App Updater
 
-Pydio Beta2 is available as Pydio Core 6.5.2 on the "Development" Channel. You just have to switch the updater plugin to this channel and check for update. You can upgrade from 6.4.2 or from previous beta 6.5.1
+Pydio Beta3 is available as Pydio Core 6.5.3 on the "Development" Channel. You just have to switch the updater plugin to this channel and check for update. You can upgrade from 6.4.2 or from previous beta 6.5.2
 
 Upgrade should successfully load the new source code, and apply the following changes : 
 * Update .htaccess content
@@ -29,15 +29,15 @@ Some UI resources may require a hard refresh (clearing your browser cache) as we
 
 ## Troubleshooting if something went wrong during upgrade
 
-The step described just above should avoid ending in an unstable state. However, if this should happen, please refer to the 6.5.2.* scripts located the code repository : 
- - https://github.com/pydio/pydio-core/blob/develop/dist/php/6.5.2.php 
- - https://github.com/pydio/pydio-core/blob/develop/dist/php/6.5.2.sql
+The step described just above should avoid ending in an unstable state. However, if this should happen, please refer to the 6.5.3.* scripts located the code repository : 
+ - https://github.com/pydio/pydio-core/blob/develop/dist/php/6.5.3.php 
+ - https://github.com/pydio/pydio-core/blob/develop/dist/php/6.5.3.sql
 
 ## Install new version from scratch
 
 Zip / Tar.gz packages are available on our download sites : 
-- https://download.pydio.com/pub/core/archives/pydio-core-6.5.2.zip
-- https://download.pydio.com/pub/core/archives/pydio-core-6.5.2.tar.gz
+- https://download.pydio.com/pub/core/archives/pydio-core-6.5.3.zip
+- https://download.pydio.com/pub/core/archives/pydio-core-6.5.3.tar.gz
 
 For Pydio Enterprise packages, please contact us through the chatroom.
 
