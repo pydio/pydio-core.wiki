@@ -1,6 +1,6 @@
 ## Known Limitations / Issues 
 
-Currently at version 6.5.4
+Currently at version 6.5.5
 
 - Please note that Linux packages (RPM/Debian) are NOT available at this time, only tarballs (zip / tar.gz)
 
@@ -11,7 +11,7 @@ Best case would be to use snapshots if you are working in a virtualized environm
 
 ## In-App Updater
 
-Pydio RC1 is available as Pydio Core 6.5.4 on the "Development" Channel. You just have to switch the updater plugin to this channel and check for update. You can upgrade from 6.4.2 or from previous beta 6.5.3
+Pydio RC1 is available as Pydio Core 6.5.5 on the "Development" Channel. You just have to switch the updater plugin to this channel and check for update. You can upgrade from 6.4.2 or from previous beta 6.5.4
 
 Upgrade should successfully load the new source code, and apply the following changes : 
 * Update .htaccess content
@@ -25,14 +25,14 @@ Some UI resources may require a hard refresh (clearing your browser cache) as we
 ## Troubleshooting if something went wrong during upgrade
 
 The step described just above should avoid ending in an unstable state. However, if this should happen, please refer to the 6.5.4.* scripts located the code repository : 
- - https://github.com/pydio/pydio-core/blob/develop/dist/php/6.5.4.php 
- - https://github.com/pydio/pydio-core/blob/develop/dist/php/6.5.4.sql
+ - https://github.com/pydio/pydio-core/blob/develop/dist/php/6.5.5.php 
+ - https://github.com/pydio/pydio-core/blob/develop/dist/php/6.5.5.sql
 
 ## Install new version from scratch
 
 Zip / Tar.gz packages are available on our download sites : 
-- https://download.pydio.com/pub/core/archives/pydio-core-6.5.4.zip
-- https://download.pydio.com/pub/core/archives/pydio-core-6.5.4.tar.gz
+- https://download.pydio.com/pub/core/archives/pydio-core-6.5.5.zip
+- https://download.pydio.com/pub/core/archives/pydio-core-6.5.5.tar.gz
 
 For Pydio Enterprise packages, please contact us through the chatroom.
 
